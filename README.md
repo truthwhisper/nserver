@@ -1,2 +1,2 @@
-# asmgh-oss
-A fork of domain-oss.
+# aspanic
+nserver.
