@@ -2,8 +2,7 @@ FROM aspanic/nserver:alpine
 
 LABEL maintainer="lucathar@gmail.com"
 
-RUN set -eux \
-    apk update \
+RUN apk update \
     && apk add --no-cache curl \
     ca-certificates \
     tzdata \
