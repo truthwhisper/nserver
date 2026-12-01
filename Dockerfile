@@ -21,7 +21,7 @@ RUN <<HEREDOC
 HEREDOC
 
 WORKDIR /opt/technitium/dns
-ADD --from /app/DnsServer/DnsServerApp/bin/Release/publish /opt/technitium/dns
+ADD /app/DnsServer/DnsServerApp/bin/Release/publish /opt/technitium/dns
 
 ENTRYPOINT ["/usr/bin/dotnet", "/opt/technitium/dns/DnsServerApp.dll"]
 CMD ["/etc/dns"]
