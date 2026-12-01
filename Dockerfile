@@ -1,4 +1,4 @@
-FROM aspanic/nserver:alpine
+FROM aspanic/nserver:alpine AS build
 
 RUN apk update \
     && apk add -U --no-cache libmsquic dotnet10-sdk git curl \
@@ -20,8 +20,9 @@ RUN <<HEREDOC
     dotnet publish DnsServer/DnsServerApp/DnsServerApp.csproj -c Release
 HEREDOC
 
+FROM aspanic/nserver:alpine
 WORKDIR /opt/technitium/dns
-ADD /app/DnsServer/DnsServerApp/bin/Release/publish /opt/technitium/dns
+COPY --link --from=build /app/DnsServer/DnsServerApp/bin/Release/publish /opt/technitium/dns
 
 ENTRYPOINT ["/usr/bin/dotnet", "/opt/technitium/dns/DnsServerApp.dll"]
 CMD ["/etc/dns"]
