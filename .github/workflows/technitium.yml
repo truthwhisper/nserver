@@ -33,6 +33,7 @@ jobs:
       - name: Build and push
         uses: docker/build-push-action@v7
         with:
+          dockerfile: ./technitium/Dockerfile
           platforms: linux/amd64,linux/arm64
           push: true
           tags: ghcr.io/truthwhisper/nserver:latest
