@@ -35,8 +35,8 @@ EXPOSE \
    5380/tcp 53443/tcp \
    67/udp
 
-LABEL maintainer = "lucathar@gmail.com"
-LABEL org.opencontainers.image.source = "https://github.com/truthwhisper/nserver"
-LABEL org.opencontainers.image.title = "ASMGH-67-DNS"
-LABEL org.opencontainers.image.licenses = "MIT"
-LABEL org.opencontainers.image.vendor = "ASMGH-67"
+LABEL maintainer="lucathar@gmail.com"
+LABEL org.opencontainers.image.source="https://github.com/truthwhisper/nserver"
+LABEL org.opencontainers.image.title="ASMGH-67-DNS"
+LABEL org.opencontainers.image.licenses="MIT"
+LABEL org.opencontainers.image.vendor="ASMGH-67"
