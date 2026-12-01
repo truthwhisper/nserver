@@ -37,3 +37,6 @@ EXPOSE \
 
 LABEL maintainer = "lucathar@gmail.com"
 LABEL org.opencontainers.image.source = "https://github.com/truthwhisper/nserver"
+LABEL org.opencontainers.image.title = "ASMGH-67-DNS"
+LABEL org.opencontainers.image.licenses = "MIT"
+LABEL org.opencontainers.image.vendor = "ASMGH-67"
